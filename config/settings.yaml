@@ -1,0 +1,23 @@
+app:
+  title: "Self-Healing RAG Pipeline"
+  language: "fr"
+  debug: false
+
+paths:
+  raw_data_path: "data/raw"
+  chroma_path: "data/chroma"
+
+rag:
+  chunk_size: 800
+  chunk_overlap: 150
+  top_k: 4
+  max_retries: 2
+  similarity_threshold: 0.25
+
+models:
+  ollama_model: "qwen2.5-coder"
+  embedding_model: "all-MiniLM-L6-v2"
+  temperature: 0.2
+
+limits:
+  max_pdf_size_mb: 20
